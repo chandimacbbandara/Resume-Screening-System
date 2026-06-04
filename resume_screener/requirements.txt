@@ -1,0 +1,8 @@
+gradio>=4.0.0
+pdfplumber
+PyPDF2
+beautifulsoup4
+requests
+python-dotenv
+huggingface_hub
+plotly
